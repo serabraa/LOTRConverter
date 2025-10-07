@@ -23,8 +23,6 @@ Easily switch between them and explore the exchange rates of the realms!
 
 ## 📸 Screenshots
 
-## 📸 Screenshots
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c4179eb0-fa3c-43d5-aac9-e44c9ac29f9c" width="250" />
   <img src="https://github.com/user-attachments/assets/14bef6cd-7cd0-4876-9232-d6db833f3dfe" width="250" />
