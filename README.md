@@ -23,7 +23,11 @@ Easily switch between them and explore the exchange rates of the realms!
 
 ## 📸 Screenshots
 
-<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2025-10-07 at 15 13 53" src="https://github.com/user-attachments/assets/c4179eb0-fa3c-43d5-aac9-e44c9ac29f9c" />
-<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2025-10-07 at 15 11 48" src="https://github.com/user-attachments/assets/14bef6cd-7cd0-4876-9232-d6db833f3dfe" />
-<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2025-10-07 at 15 13 34" src="https://github.com/user-attachments/assets/a20234a8-861d-4a3c-a06e-2d1394901bc8" />
-<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2025-10-07 at 15 13 43" src="https://github.com/user-attachments/assets/f6650d11-bd43-49c7-8cdf-4ae072c4dde6" />
+## 📸 Screenshots
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c4179eb0-fa3c-43d5-aac9-e44c9ac29f9c" width="250" />
+  <img src="https://github.com/user-attachments/assets/14bef6cd-7cd0-4876-9232-d6db833f3dfe" width="250" />
+  <img src="https://github.com/user-attachments/assets/a20234a8-861d-4a3c-a06e-2d1394901bc8" width="250" />
+  <img src="https://github.com/user-attachments/assets/f6650d11-bd43-49c7-8cdf-4ae072c4dde6" width="250" />
+</p>
